@@ -1,0 +1,64 @@
+{
+  "source_file": "D:\\movie_buddy\\data\\movie_buddy_starter_3000.xlsx",
+  "row_counts": {
+    "Titles": 3000,
+    "Where to watch": 8886,
+    "Data dictionary": 46,
+    "Sources and credits": 5
+  },
+  "title_type_counts": {
+    "Movie": 2477,
+    "Series": 523
+  },
+  "language_counts": {
+    "English": 1100,
+    "Hindi": 450,
+    "Tamil": 250,
+    "Telugu": 250,
+    "Malayalam": 250,
+    "Kannada": 250,
+    "Korean": 200,
+    "Japanese": 120,
+    "Spanish": 80,
+    "French": 50
+  },
+  "certification_counts": {
+    "UA": 542,
+    "U/A 13+": 163,
+    "Unknown": 1226,
+    "A": 309,
+    "U": 497,
+    "U/A 7+": 33,
+    "U/A 16+": 230
+  },
+  "access_type_counts": {
+    "Subscription": 4472,
+    "Rent": 2103,
+    "Buy": 1274,
+    "Free with ads": 1018,
+    "Free": 19
+  },
+  "platform_group_count": 22,
+  "null_counts_titles": {
+    "runtime_min": 285,
+    "length_bucket": 285,
+    "seasons": 2477,
+    "episodes": 2477,
+    "binge_hours": 2749,
+    "rating": 14,
+    "poster_url": 4,
+    "imdb_url": 5,
+    "director_or_creator": 92,
+    "top_cast": 15
+  },
+  "cert_unknown_count": 1226,
+  "cert_normalized_count": 5,
+  "placeholder_overview_ids": [
+    "m_256024",
+    "m_256027"
+  ],
+  "undocumented_columns": {
+    "Titles": [],
+    "Where to watch": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "chunk_strategy": "enriched_1_title_per_chunk",
+  "chunk_count": 3000,
+  "char_length": {
+    "min": 193,
+    "avg": 599.0,
+    "p95": 902,
+    "max": 1306
+  },
+  "word_length": {
+    "min": 24,
+    "avg": 87.5,
+    "p95": 136,
+    "max": 210
+  },
+  "words_over_350": 0,
+  "scalar_metadata_keys": [
+    "title_id",
+    "type",
+    "language",
+    "industry",
+    "era",
+    "release_year",
+    "runtime_min",
+    "length_bucket",
+    "seasons",
+    "episodes",
+    "binge_hours",
+    "certification_in",
+    "intensity",
+    "free_to_watch",
+    "rating",
+    "vote_count",
+    "popularity"
+  ]
+}
