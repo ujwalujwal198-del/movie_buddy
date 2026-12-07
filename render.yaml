@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: movie-buddy
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.app:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: GROQ_TEMPERATURE
+        value: "0.2"
+      - key: GROQ_MAX_TOKENS
+        value: "500"
+      - key: EMBEDDING_MODEL
+        value: BAAI/bge-small-en-v1.5
+      - key: CHROMA_DIR
+        value: data/chroma
+      - key: CHROMA_COLLECTION
+        value: movie_buddy_titles
+      - key: PROCESSED_TITLES_PATH
+        value: data/processed/titles.json
+      - key: MAX_RESULTS
+        value: "5"
+      - key: SESSION_STATELESS
+        value: "true"

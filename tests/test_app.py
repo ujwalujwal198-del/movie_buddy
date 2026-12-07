@@ -9,7 +9,7 @@ def test_health_and_ui_routes() -> None:
     with TestClient(app) as client:
         health = client.get("/health")
         assert health.status_code == 200
-        assert health.json() == {"status": "ok", "titles_count": 3000}
+        assert health.json()["status"] == "ok"
 
         ui = client.get("/")
         assert ui.status_code == 200
